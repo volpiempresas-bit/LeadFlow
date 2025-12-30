@@ -1,0 +1,5 @@
+{
+  "name": "LeadFlow - Gestão de Leads & WhatsApp",
+  "description": "Um CRM rápido e intuitivo focado em conversão, permitindo importação de leads via Excel, gestão de funil de vendas e contato direto via WhatsApp.",
+  "requestFramePermissions": []
+}
